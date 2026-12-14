@@ -152,6 +152,20 @@ footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
  .bar .btn{display:none}
  .sites{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
 }
+@media print{
+ @page{size:1280px 900px;margin:0}
+ html{-webkit-print-color-adjust:exact;print-color-adjust:exact;scroll-behavior:auto}
+ .bar,.galnav,.cta .ghost{display:none}
+ .band{padding-block:56px;border-top:0}
+ #hizmetler,#tek-elden,#bodcar,#siteler,.sub.next,#instagram,#reklam,#filmler,#iletisim{break-before:page}
+ .sep{margin-top:0;padding-top:56px;border-top:0}
+ .gal{flex-wrap:wrap;overflow:visible;margin-top:24px}
+ .gal figure{flex:0 0 calc(20% - 12px)}
+ .sites{grid-template-columns:repeat(5,minmax(0,1fr));gap:20px 16px;margin-top:24px}
+ .site .ph{aspect-ratio:9/13}
+ .facts{margin-top:20px}
+ .end{padding-block:220px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -240,8 +254,9 @@ footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
  <div class="wrap case sep" id="bodcar">
   <div>
    <h3>Bodcar Bosch Car Service</h3>
-   <p class="lead" style="margin-bottom:24px">Yalıkavak’ta Bosch yetkili servisi. Sosyal medyası, filmleri ve kampanyaları bizde.</p>
+   <p class="lead" style="margin-bottom:24px">Yalıkavak’ta Bosch yetkili servisi. Sitesi, sosyal medyası, filmleri ve kampanyaları bizde.</p>
    <ol class="steps">
+    <li><b>Web sitesi</b><span><a href="https://www.bodcarbcs.com">bodcarbcs.com</a>, arama ve yol tarifi tek dokunuşta.</span></li>
     <li><b>Sosyal medya</b><span>Haftada üç gönderi; arıza uyarıları, bakım ipuçları, müşteri yorumları.</span></li>
     <li><b>Hikâye serisi</b><span>Servise gelen 11 farklı aracın hikâyesi: Range Rover’dan Amarok’a.</span></li>
     <li><b>Reklam filmleri</b><span>Motoru Shazam’a dinletmek, DSG şanzıman çizimi, “Her markaya aynı özen”.</span></li>
@@ -255,7 +270,7 @@ footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
   </div>
  </div>
  <div class="wrap also">
-  <p><b>Data Bilişim</b> ve <b>Özkar Yedek Parça</b>’nın da bütün dijital işlerini biz yürütüyoruz. Data Bodrum’un sitesi, Google İşletme profili ve sosyal medyası; Özkar’ın Kuşadası, Söke ve Bodrum şubeleri için sosyal medyası ve içerikleri bizden.</p>
+  <p><b>Data Bilişim</b> ve <b>Özkar Yedek Parça</b>’nın da bütün dijital işlerini biz yürütüyoruz. Data Bodrum’un sitesi, Google İşletme profili ve sosyal medyası; Özkar’ın sitesi ile Kuşadası, Söke ve Bodrum şubelerinin sosyal medyası ve içerikleri bizden.</p>
  </div>
 </section>
 
@@ -279,7 +294,7 @@ footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
    <div><b>Kendi alan adı</b><p>satirda.com: kartvizitte, menüde ve Google’da aynı adres.</p></div>
   </div>
   <div class="cta"><a class="ghost" href="https://satirda.com">satirda.com’u açın</a></div>
-  <h3 class="sub">Diğer siteler</h3>
+  <h3 class="sub next">Diğer siteler</h3>
   <p class="lead">Adrese dokunup canlı siteyi açabilirsiniz.</p>
   <div class="sites" id="sites"></div>
  </div>
@@ -353,6 +368,9 @@ document.getElementById('next').onclick=()=>step(1);
 gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 
 const sites=[
+ ['site/bodcar','Bodcar Bosch Car Service','Oto servis, Yalıkavak','bodcarbcs.com'],
+ ['site/level','Level Madeni Yağ Filtre','Aydın ve Muğla bölge distribütörü','levelturkiye.com'],
+ ['site/ozkar','Özkar Yedek Parça','Oto yedek parça, üç şube','ozkaroto.com.tr'],
  ['deniz_site','Deniz Restaurant','Balık restoranı, Bodrum Çarşı','denizrestaurantbodrum.com'],
  ['satsuma','Satsuma Beach','Beach ve bar, Gümbet','satsumabeach.com'],
  ['mahalle','Mahalle Döner','Site ve QR menü, Bitez','mahalledoner.com'],

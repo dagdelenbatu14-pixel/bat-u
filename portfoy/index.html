@@ -124,7 +124,7 @@ p{margin:0}
 .ads ul{margin:16px 0 0;padding-left:18px}
 .ads li{margin-bottom:8px}
 
-.films{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:36px}
+.films{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:36px}
 .films figure{margin:0}
 .films video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000;cursor:pointer}
 .films figcaption{font-size:14px;color:var(--mut);margin-top:8px}
@@ -171,7 +171,7 @@ footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
  .facts{grid-template-columns:repeat(4,minmax(0,1fr))}
  .stage{max-height:520px}
  .gal figure{break-inside:avoid}
- .films{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .films{grid-template-columns:repeat(4,minmax(0,1fr))}
  .films figure{break-inside:avoid}
  #siteler{padding-top:40px}
  .feat{width:54%;margin-top:20px}
@@ -397,7 +397,7 @@ const sites=[
  ['site/pedasa','Pedasa Futbol Kulübü','Amatör futbol kulübü','pedasafutbolsporkulubu.com']];
 document.getElementById('sites').innerHTML=sites.map(s=>`<div class="site"><div class="ph"><img loading="lazy" src="img/${s[0]}.jpg" alt="${esc(s[1])} sitesi, telefonda"></div><h3>${esc(s[1])}</h3><p>${esc(s[2])}</p><a class="dom" href="https://${esc(s[3])}">${s[3].includes('github.io')?'Siteyi açın':esc(s[3].replace(/\/$/,''))}</a></div>`).join('');
 
-const films=[['deniz','Deniz Restaurant · reklam filmi'],['yagmur','Teknik Yapı · Yağmur Testi'],['piston','Bodcar · motoru Shazam’a dinletmek'],['level','Level Türkiye · ürün filmi'],['dsg','Bodcar · DSG şanzıman'],['kitap','Bodcar · Her markaya aynı özen']];
+const films=[['yagmur','Teknik Yapı · Yağmur Testi'],['piston','Bodcar · motoru Shazam’a dinletmek'],['dsg','Bodcar · DSG şanzıman'],['alarm','Data Bodrum · yangın alarmı nasıl çalışır?']];
 document.getElementById('films').innerHTML=films.map(f=>`<figure><video src="video/${f[0]}.mp4" poster="img/reel/${f[0]}.jpg" preload="none" playsinline controls aria-label="${esc(f[1])}"></video><figcaption>${esc(f[1])}</figcaption></figure>`).join('');
 }
 </script>

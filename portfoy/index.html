@@ -155,7 +155,7 @@ footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 @media print{
  @page{size:1280px 900px;margin:0}
  html{-webkit-print-color-adjust:exact;print-color-adjust:exact;scroll-behavior:auto}
- .bar,.galnav,.cta .ghost{display:none}
+ .bar,.galnav,.cta .ghost,.noprint{display:none}
  .band{padding-block:56px;border-top:0}
  #hizmetler,#tek-elden,#bodcar,#siteler,.sub.next,#instagram,#reklam,#filmler,#iletisim{break-before:page}
  .sep{margin-top:0;padding-top:56px;border-top:0}
@@ -165,6 +165,20 @@ footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
  .site .ph{aspect-ratio:9/13}
  .facts{margin-top:20px}
  .end{padding-block:220px}
+ .hero .top{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .case{grid-template-columns:minmax(0,1fr) minmax(0,1fr);break-inside:avoid}
+ .feat{grid-template-columns:minmax(0,8fr) minmax(0,3fr);break-inside:avoid}
+ .facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .stage{max-height:520px}
+ .gal figure{break-inside:avoid}
+ .films{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .films figure{break-inside:avoid}
+ #siteler{padding-top:40px}
+ .feat{width:54%;margin-top:20px}
+ .facts{margin-top:14px}
+ .facts p{font-size:14px}
+ .gal{justify-content:flex-start}
+ .gal figure{flex:0 0 calc(17% - 12px)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -339,7 +353,7 @@ footer{padding:24px max(5vw,16px);border-top:1px solid var(--line);font-size:14p
 <section class="band" id="filmler">
  <div class="wrap">
   <h2>Film ve drone çekimi</h2>
-  <p class="lead">Atölyede, mağazada, restoranda gerçek çekim; mekânı havadan gösteren drone görüntüleri. Dokunun, oynatın.</p>
+  <p class="lead">Atölyede, mağazada, restoranda gerçek çekim; mekânı havadan gösteren drone görüntüleri. <span class="noprint">Dokunun, oynatın.</span></p>
   <div class="films" id="films"></div>
  </div>
 </section>
